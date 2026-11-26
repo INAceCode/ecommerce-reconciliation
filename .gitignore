@@ -1,0 +1,19 @@
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Salidas generadas y logs locales (el código los recrea solo)
+logs/
+data/output/
+
+# Artefactos futuros de PyInstaller (.exe)
+build/
+dist/
+*.spec
+
+# Configuración personal del editor
+.vscode/

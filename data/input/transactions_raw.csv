@@ -1,0 +1,11 @@
+transaction_id,amount,email,status
+TRX-001,150.50,ana@empresa.com,COMPLETED
+TRX-002,89.99,carlos@tienda.co,PENDING
+TRX-001,200.00,repetido@mail.com,COMPLETED
+,45.00,sinid@mail.com,COMPLETED
+TRX-003,-25.00,negativo@mail.com,REFUNDED
+TRX-004,0.00,cero@mail.com,COMPLETED
+TRX-005,cincuenta,texto@mail.com,COMPLETED
+TRX-006,75.00,correo-malo.com,COMPLETED
+TRX-007,120.00,pedro@mail.com,CANCELLED
+TRX-008,310.25,luisa@banco.com,REFUNDED
